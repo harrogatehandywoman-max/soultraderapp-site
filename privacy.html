@@ -39,7 +39,7 @@
 <li>Who can read it: only your own account. As the people who run SoulTrader we could reach it, but we don't look at it unless you ask us for help and say we can.</li>
 <li>Safety copies: when your data is saved over, the server keeps the earlier copy for up to 7 days in case something goes wrong.</li>
 <li>Photos (receipts, jobs, windows, your logo) are never sent. The account only keeps a note of which job or receipt a photo belongs to.</li>
-<li>To delete it: Settings &rarr; Delete Account. Your account, the copy of your data and the safety copies are removed from the server straight away. If you signed in with Apple, Apple asks you to confirm it's you and we tell Apple to cancel the sign-in. What's on your phone stays on it until you delete the app.</li>
+<li>To delete it: Settings &rarr; Account &rarr; Delete Account. Your account, the copy of your data and the safety copies are removed from the server straight away. If you signed in with Apple, Apple asks you to confirm it's you and we tell Apple to cancel the sign-in. What's on your phone stays on it until you delete the app.</li>
 </ul>
 
 <h2>Your data on your phone</h2>
@@ -62,12 +62,12 @@
 <tr><td>Everything you save in SoulTrader, except photos</td><td>Supabase, into your account, on servers in London</td><td>While you're signed in: a few seconds after you change something, and when you open the app. With no signal it waits until there is some</td></tr>
 <tr><td>That you are signing in to SoulTrader</td><td>Apple or Google, who then pass proof of who you are to Supabase</td><td>Only when you tap Sign in with Apple or Sign in with Google, on versions of the app that have those buttons</td></tr>
 <tr><td>A one-time code from Apple</td><td>Our server (Supabase, London), then Apple</td><td>When you delete an account that signed in with Apple, to cancel the sign-in. Used once and not kept</td></tr>
-<tr><td>A postcode, or a map position from your phone's location</td><td><a href="https://postcodes.io">postcodes.io</a>, a free UK postcode lookup</td><td>When you type or paste an address, a postcode or a position (coordinates), or save a location, to find the area. Also when you open the map, for an address that has a postcode but no map position yet, including your own address from Settings, which is shown as your Start/Finish pin. Only the postcode is sent</td></tr>
+<tr><td>A postcode, or a map position (your phone's, or a pin you paste)</td><td><a href="https://postcodes.io">postcodes.io</a>, a free UK postcode lookup</td><td>When you type or paste an address, a postcode or a position (coordinates), or save a location, to find the area. Also when you open the map or Wrap Up, for an address that has a postcode but no map position yet, including your own address from Settings, which is shown as your Start/Finish pin. For a typed address only the postcode is sent</td></tr>
 <tr><td>An address that has no map position yet and no postcode to find it by: a customer's, a supplier's or your own. The address only, never the customer's name</td><td>Apple's address lookup, built into your iPhone</td><td>When you open the map, to place it. Each address is looked up once and the answer is kept on your phone</td></tr>
-<tr><td>The area of map you're looking at</td><td>Apple Maps, built into your iPhone</td><td>When you open the map (Jobs &rarr; Map). Your customers' names and addresses are not sent. The pins are added on your phone</td></tr>
+<tr><td>The area of map you're looking at</td><td>Apple Maps, built into your iPhone</td><td>When you open the map (Jobs &rarr; Map View). Your customers' names and addresses are not sent. The pins are added on your phone</td></tr>
 <tr><td>The positions of the stops in your day: your start and finish address, each job, and anywhere you added</td><td>Apple Maps, built into your iPhone</td><td>When the Wrap Up screen opens, to work out the driving distance between them and fill in your miles. The positions only, never a customer's name or address. Nothing is sent if your phone doesn't have this part of the app (builds before December 2026), and nothing is kept by Apple for us</td></tr>
 <tr><td>Where your phone is</td><td>Apple's address lookup, built into your iPhone</td><td>When you tap Save This Location or This Location, to find the nearest address</td></tr>
-<tr><td>A Google Maps link you paste into an address box</td><td>Google</td><td>When you paste it, and again when you open the map if the pin couldn't be read the first time. The link is opened with Google to read where the pin is</td></tr>
+<tr><td>A Google Maps or Apple Maps link you paste into an address box</td><td>Google or Apple</td><td>When you paste it, and again when you open the map or Wrap Up if the pin couldn't be read the first time. The link is opened with Google or Apple to read where the pin is. The pin's position then goes to postcodes.io</td></tr>
 <tr><td>Your app version, type of phone, a random number for this copy of the app, and a short technical note if the app crashed</td><td>Expo, our app update service. The random number isn't linked to you</td><td>When the app checks for an update</td></tr>
 <tr><td>An address or map pin</td><td>Your maps app (Apple Maps, Google Maps or Waze), Google Maps or what3words</td><td>When you tap Navigate To, Check on Map, Search Google Maps or Open in What3Words. View Route on Wrap Up opens the day's stops in Google Maps</td></tr>
 <tr><td>A customer's phone number or email, and the message you're sending them</td><td>WhatsApp, or your phone's own Messages, Mail or Phone app</td><td>Only when you tap WhatsApp, Text, Email or Call. You press send yourself</td></tr>
@@ -75,7 +75,7 @@
 <tr><td>Booked jobs</td><td>The calendar you choose on your phone, which syncs however you've set it up (iCloud, Google, Outlook)</td><td>When you book a job with a calendar set</td></tr>
 <tr><td>A booked job's shopping list (items, quantities, suppliers, what's already bought)</td><td>The same calendar, in the job's event notes, so your calendar provider (Google, Microsoft, Apple) holds it</td><td>Only if you switch on "Add shopping list to calendar events" (Settings &rarr; Calendar &amp; Accounting). Off unless you turn it on</td></tr>
 <tr><td>Everything SoulTrader keeps on your phone, photos included</td><td>Apple, in your iPhone's own backup</td><td>Only if you have iPhone backups switched on</td></tr>
-<tr><td>Purchase and crash details</td><td>Apple, under Apple's privacy policy</td><td>When you download or subscribe through the App Store</td></tr>
+<tr><td>Purchase and crash details</td><td>Apple, under Apple's privacy policy</td><td>When you download through the App Store</td></tr>
 </table>
 <p>SoulTrader reads your phone's calendars only to show when you're busy. That stays on your phone.</p>
 <p>When you tap From My Contacts, your iPhone shows your contacts and SoulTrader only gets the one person you pick. SoulTrader never reads the rest of your contacts. The one you pick is saved as a customer, like any you type in.</p>
@@ -83,6 +83,7 @@
 <p>Face ID Lock is checked by your iPhone. SoulTrader never sees your face or fingerprint.</p>
 <p>Reminders you set on tasks are made and shown by your phone. Nothing is sent to us or anyone else.</p>
 <p>Photos you take or choose in SoulTrader (receipts, jobs, windows, your logo) stay on your phone. They are not sent to your account.</p>
+<p>Your own position is shown on the map as a blue dot once you've allowed location. It stays on your phone.</p>
 <p>SoulTrader has no adverts, and we don't sell or share your data.</p>
 
 <h2>This website</h2>
