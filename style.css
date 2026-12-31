@@ -121,3 +121,16 @@ body.landing{background:var(--ink);color:var(--white);min-height:100vh;display:f
 .clip img{display:block;width:100%;height:auto}
 .clip span{display:block;padding:10px 14px;font-weight:700;font-size:14px;border-top:1px solid var(--line)}
 @media (max-width:520px){.press{grid-template-columns:1fr}}
+/* About page: videos */
+.vids{display:grid;grid-template-columns:150px 1fr;gap:18px;align-items:center;margin-top:16px}
+.vids img{display:block;width:100%;height:auto;border-radius:18px}
+.vids .pill{margin:0 8px 8px 0}
+.reel{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 0 14px;margin-top:16px;-webkit-overflow-scrolling:touch}
+.reel a{flex:0 0 176px;scroll-snap-align:start;background:var(--ink);color:var(--white);border-radius:18px;overflow:hidden;text-decoration:none;display:flex;flex-direction:column}
+.reel .shot{position:relative;display:block}
+.reel .shot img{display:block;width:100%;height:auto}
+.reel .shot::after{content:"";position:absolute;left:0;right:0;bottom:0;height:17%;background:linear-gradient(rgba(21,19,24,0),var(--ink) 32%)}
+.reel b{position:absolute;left:12px;bottom:4px;z-index:1;display:flex;align-items:center;gap:6px;font-size:17px;line-height:1;letter-spacing:-.01em}
+.reel b svg{width:11px;height:13px;fill:var(--lime)}
+.reel .t{font-weight:700;font-size:14px;line-height:1.25;padding:8px 12px 14px;min-height:35px}
+
