@@ -133,4 +133,14 @@ body.landing{background:var(--ink);color:var(--white);min-height:100vh;display:f
 .reel b{position:absolute;left:12px;bottom:4px;z-index:1;display:flex;align-items:center;gap:6px;font-size:17px;line-height:1;letter-spacing:-.01em}
 .reel b svg{width:11px;height:13px;fill:var(--lime)}
 .reel .t{font-weight:700;font-size:14px;line-height:1.25;padding:8px 12px 14px;min-height:35px}
-
+.reelwrap{position:relative}
+.reelwrap::after,.reelwrap::before{content:"";position:absolute;top:4px;bottom:14px;width:44px;pointer-events:none;opacity:0;transition:opacity .2s}
+.reelwrap::after{right:0;background:linear-gradient(90deg,rgba(244,240,234,0),var(--cream));opacity:1}
+.reelwrap::before{left:0;z-index:1;background:linear-gradient(270deg,rgba(244,240,234,0),var(--cream))}
+.reelwrap.end::after{opacity:0}
+.reelwrap.mid::before{opacity:1}
+.rprev,.rnext{position:absolute;top:calc(50% - 22px);z-index:2;width:44px;height:44px;border-radius:50%;border:0;background:var(--lime);cursor:pointer;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 10px rgba(21,19,24,.28)}
+.rprev[hidden],.rnext[hidden]{display:none}
+.rprev{left:-8px}
+.rnext{right:-8px}
+.rprev svg,.rnext svg{width:10px;height:16px;fill:none;stroke:var(--ink);stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
